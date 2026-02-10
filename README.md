@@ -32,6 +32,7 @@ Windows File System
 
 
 
+
 ## 📂 Source Files
 
 The following files are used as input and processed by the SSIS package:
@@ -66,6 +67,7 @@ Project Name: CopyFileAndZip
 Package File: Package.dtsx
 
 
+
 <img width="764" height="163" alt="image" src="https://github.com/user-attachments/assets/6a8400cb-7206-4149-979f-cfe0b130304e" />
 
 
@@ -76,6 +78,8 @@ Control Flow driven file processing
 File system operations
 
 ZIP file generation logic
+
+
 <img width="356" height="430" alt="image" src="https://github.com/user-attachments/assets/1f5b7f53-a851-4a38-a73f-471efa8c0983" />
 
 
@@ -83,6 +87,7 @@ ZIP file generation logic
 
 
 <img width="961" height="517" alt="image" src="https://github.com/user-attachments/assets/2f1c464e-609a-4455-a6a0-053b611033db" />
+
 
 
 ## Control Flow Logic
