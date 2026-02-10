@@ -1,0 +1,632 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="2/8/2026 5:47:05 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="LAPTOP-NQ3GQKTQ"
+  DTS:CreatorName="LAPTOP-NQ3GQKTQ\Lenovo"
+  DTS:DTSID="{2775C906-BEB0-4701-B708-F55F896C0D24}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1010.2"
+  DTS:LocaleID="16393"
+  DTS:ObjectName="Package"
+  DTS:PackageType="5"
+  DTS:VersionBuild="15"
+  DTS:VersionGUID="{CFD8DACE-2F7B-4695-AD38-0F248B84A4F8}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Data_1.csv]"
+      DTS:CreationName="FILE"
+      DTS:DTSID="{64FA6994-D62E-4BA1-A9E5-72AE88EA01D0}"
+      DTS:ObjectName="Data_1.csv">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="D:\Company Work\SSIS\DAILY TASK\03-02-26\Main Folder\Data_1.csv" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Data_2.csv]"
+      DTS:CreationName="FILE"
+      DTS:DTSID="{53D76BC0-31B8-46B6-AE3F-E119C339E8F9}"
+      DTS:ObjectName="Data_2.csv">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="D:\Company Work\SSIS\DAILY TASK\03-02-26\Main Folder\Data_2.csv" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Data_3.csv]"
+      DTS:CreationName="FILE"
+      DTS:DTSID="{38C815F4-68DB-44E6-8EBC-245DF77B35AD}"
+      DTS:ObjectName="Data_3.csv">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="D:\Company Work\SSIS\DAILY TASK\03-02-26\Main Folder\Data_3.csv" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{0CA6FD73-A363-46F5-BF9B-964DAA388457}"
+      DTS:IncludeInDebugDump="2345"
+      DTS:Namespace="User"
+      DTS:ObjectName="Copy_var">
+      <DTS:VariableValue
+        DTS:DataType="8">D:\Company Work\SSIS\Daily Task\03-02-26\MAIN FOLDER\*.txt</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{880185A1-2976-4B4F-8DD3-DFE4ECB88105}"
+      DTS:IncludeInDebugDump="2345"
+      DTS:Namespace="User"
+      DTS:ObjectName="CreateNewDirectoryForUnZip">
+      <DTS:VariableValue
+        DTS:DataType="8">D:\Company Work\SSIS\Daily Task\03-02-26\UnZip Folder</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{219BE9A3-59E4-496F-993C-B75B4C9E2F9B}"
+      DTS:IncludeInDebugDump="2345"
+      DTS:Namespace="User"
+      DTS:ObjectName="CreateNewDirectry">
+      <DTS:VariableValue
+        DTS:DataType="8">D:\Company Work\SSIS\Daily Task\03-02-26\Copy Folder</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{C66C23AF-8310-4C07-9EFD-7FF9BCEA00DD}"
+      DTS:IncludeInDebugDump="2345"
+      DTS:Namespace="User"
+      DTS:ObjectName="CreateNewDirectryForZip">
+      <DTS:VariableValue
+        DTS:DataType="8">D:\Company Work\SSIS\Daily Task\03-02-26\Zip Folder</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{F2ABED7D-5923-421C-8EB2-822EC0C3EEEC}"
+      DTS:IncludeInDebugDump="2345"
+      DTS:Namespace="User"
+      DTS:ObjectName="CreateNewDirectryForZip1">
+      <DTS:VariableValue
+        DTS:DataType="8">D:\Company Work\SSIS\Daily Task\03-02-26\Zip Folder</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{972BC7A2-D060-4E12-B15E-407FA71D59DA}"
+      DTS:IncludeInDebugDump="2345"
+      DTS:Namespace="User"
+      DTS:ObjectName="Create_folder">
+      <DTS:VariableValue
+        DTS:DataType="8">D:\Company Work\SSIS\Daily Task\03-02-26\MAIN FOLDER</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{F9C555EC-42CA-455C-931F-8550D8B23077}"
+      DTS:IncludeInDebugDump="2345"
+      DTS:Namespace="User"
+      DTS:ObjectName="NewDirectryPath">
+      <DTS:VariableValue
+        DTS:DataType="8">D:\Company Work\SSIS\Daily Task\03-02-26\CopyFolder</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{E4873BFD-D43B-4C2B-B089-AE96D0BC862B}"
+      DTS:IncludeInDebugDump="2345"
+      DTS:Namespace="User"
+      DTS:ObjectName="NewFilePath">
+      <DTS:VariableValue
+        DTS:DataType="8">D:\Company Work\SSIS\Daily Task\03-02-26\Copy Folder\Yash Vishwakarma.txt</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{F6219787-311D-4845-87B0-890C748907E0}"
+      DTS:IncludeInDebugDump="2345"
+      DTS:Namespace="User"
+      DTS:ObjectName="temp">
+      <DTS:VariableValue
+        DTS:DataType="8">D:\Company Work\SSIS\Daily Task\03-02-26\Copy Folder\okok</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{C453612C-8709-4161-A359-D23007A2409F}"
+      DTS:IncludeInDebugDump="2345"
+      DTS:Namespace="User"
+      DTS:ObjectName="Variable">
+      <DTS:VariableValue
+        DTS:DataType="8">D:\Company Work\SSIS\Daily Task\03-02-26</DTS:VariableValue>
+    </DTS:Variable>
+  </DTS:Variables>
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Copy file 1"
+      DTS:CreationName="Microsoft.FileSystemTask"
+      DTS:Description="File System Task"
+      DTS:DTSID="{dc784cc7-10d1-4758-9bdc-b3df3b298d73}"
+      DTS:ExecutableType="Microsoft.FileSystemTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Copy file 1"
+      DTS:TaskContact="File System Task;Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="2">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <FileSystemData
+          TaskOverwriteDestFile="True"
+          TaskSourcePath="{64FA6994-D62E-4BA1-A9E5-72AE88EA01D0}"
+          TaskDestinationPath="User::CreateNewDirectry"
+          TaskIsDestinationVariable="True" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Copy File 2"
+      DTS:CreationName="Microsoft.FileSystemTask"
+      DTS:Description="File System Task"
+      DTS:DTSID="{3dc6dd9f-e498-43df-af2e-b4f05e1b150d}"
+      DTS:ExecutableType="Microsoft.FileSystemTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Copy File 2"
+      DTS:TaskContact="File System Task;Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <FileSystemData
+          TaskOverwriteDestFile="True"
+          TaskSourcePath="{53D76BC0-31B8-46B6-AE3F-E119C339E8F9}"
+          TaskDestinationPath="User::CreateNewDirectry"
+          TaskIsDestinationVariable="True" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Copy File 3"
+      DTS:CreationName="Microsoft.FileSystemTask"
+      DTS:Description="File System Task"
+      DTS:DTSID="{4046c873-a229-45d1-aaf7-e3308c4aeca9}"
+      DTS:ExecutableType="Microsoft.FileSystemTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Copy File 3"
+      DTS:TaskContact="File System Task;Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <FileSystemData
+          TaskOverwriteDestFile="True"
+          TaskSourcePath="{38C815F4-68DB-44E6-8EBC-245DF77B35AD}"
+          TaskDestinationPath="User::CreateNewDirectry"
+          TaskIsDestinationVariable="True" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Create directry For Copy"
+      DTS:CreationName="Microsoft.FileSystemTask"
+      DTS:Description="File System Task"
+      DTS:DTSID="{b8a7819d-9b5e-47e3-b0f5-09078bad9d7d}"
+      DTS:ExecutableType="Microsoft.FileSystemTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Create directry For Copy"
+      DTS:TaskContact="File System Task;Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <FileSystemData
+          TaskOperationType="CreateDirectory"
+          TaskSourcePath="User::CreateNewDirectry"
+          TaskIsSourceVariable="True" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\CreateNewDirectryForZip"
+      DTS:CreationName="Microsoft.FileSystemTask"
+      DTS:Description="File System Task"
+      DTS:DTSID="{73365bc4-ba45-4dfb-a08c-65b3c7dfac44}"
+      DTS:ExecutableType="Microsoft.FileSystemTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="CreateNewDirectryForZip"
+      DTS:TaskContact="File System Task;Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <FileSystemData
+          TaskOperationType="CreateDirectory"
+          TaskSourcePath="User::CreateNewDirectryForZip"
+          TaskIsSourceVariable="True"
+          TaskDestinationPath="User::CreateNewDirectryForZip"
+          TaskIsDestinationVariable="True" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\unzip"
+      DTS:CreationName="Microsoft.ExecuteProcess"
+      DTS:Description="Execute Process Task"
+      DTS:DTSID="{56d51ed5-f230-403c-bce0-52c002490f14}"
+      DTS:ExecutableType="Microsoft.ExecuteProcess"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="unzip"
+      DTS:TaskContact="Execute Process Task;Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <ExecuteProcessData
+          Executable="D:\Company Work\SSIS\DATA_FILES\7za.exe"
+          Arguments="e &quot;D:\Company Work\SSIS\Daily Task\03-02-26\Zip Folder\MyZipFile.zip&quot;"
+          WorkingDirectory="D:\Company Work\SSIS\Daily Task\03-02-26\unzip folder" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Zip the Folder"
+      DTS:CreationName="Microsoft.ExecuteProcess"
+      DTS:Description="Execute Process Task"
+      DTS:DTSID="{c9428532-9740-491c-8bf6-01943511bd9e}"
+      DTS:ExecutableType="Microsoft.ExecuteProcess"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Zip the Folder"
+      DTS:TaskContact="Execute Process Task;Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <ExecuteProcessData
+          Executable="D:\Company Work\SSIS\DATA_FILES\7za.exe"
+          Arguments="a -tzip &quot;D:\Company Work\SSIS\Daily Task\03-02-26\Zip Folder\MyZipFile.zip&quot; &quot;D:\Company Work\SSIS\Daily Task\03-02-26\Copy Folder\*.csv&quot;" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{f1d652d1-1e38-4cb1-b95d-80de0ab6161f}"
+      DTS:From="Package\Create directry For Copy"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\Copy file 1" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{fdfaff6a-a5ba-41cb-a685-c341f00ed0c1}"
+      DTS:From="Package\Create directry For Copy"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 1"
+      DTS:To="Package\Copy File 2" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 2]"
+      DTS:CreationName=""
+      DTS:DTSID="{961651a4-2e36-4729-a3df-ab73427f20c2}"
+      DTS:From="Package\Create directry For Copy"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 2"
+      DTS:To="Package\Copy File 3" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 3]"
+      DTS:CreationName=""
+      DTS:DTSID="{7a22b501-ba00-499e-8f61-fa6aa23f6dfc}"
+      DTS:From="Package\Copy file 1"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 3"
+      DTS:To="Package\CreateNewDirectryForZip" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 4]"
+      DTS:CreationName=""
+      DTS:DTSID="{f208d079-8521-4a21-918e-163513cc0694}"
+      DTS:From="Package\Copy File 2"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 4"
+      DTS:To="Package\CreateNewDirectryForZip" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 5]"
+      DTS:CreationName=""
+      DTS:DTSID="{d433cf2f-e73c-47bb-9bb4-2a649df28adb}"
+      DTS:From="Package\Copy File 3"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 5"
+      DTS:To="Package\CreateNewDirectryForZip" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 6]"
+      DTS:CreationName=""
+      DTS:DTSID="{047b27a8-f6af-4f95-b6b5-e1c38e47b51e}"
+      DTS:From="Package\CreateNewDirectryForZip"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 6"
+      DTS:To="Package\Zip the Folder" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 7]"
+      DTS:CreationName=""
+      DTS:DTSID="{6e717584-511a-4ca5-af93-6c31309036b2}"
+      DTS:From="Package\Zip the Folder"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 7"
+      DTS:To="Package\unzip" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="127.2,41.6"
+          Id="Package\Copy file 1"
+          TopLeft="60,213.988094167281" />
+        <NodeLayout
+          Size="131.2,41.6"
+          Id="Package\Copy File 2"
+          TopLeft="263.250650270535,210.112168268308" />
+        <NodeLayout
+          Size="131.2,51.2"
+          Id="Package\Copy File 3"
+          TopLeft="460.14217390439,192.723808600864" />
+        <NodeLayout
+          Size="146.4,41.6"
+          Id="Package\Create directry For Copy"
+          TopLeft="162.470232496511,60" />
+        <NodeLayout
+          Size="196.8,41.6"
+          Id="Package\CreateNewDirectryForZip"
+          TopLeft="223.392848215467,358.535712209734" />
+        <NodeLayout
+          Size="103.2,41.6"
+          Id="Package\unzip"
+          TopLeft="672.483432143845,194.143915950219" />
+        <NodeLayout
+          Size="181.6,41.6"
+          Id="Package\Zip the Folder"
+          TopLeft="561.676559891187,353.574601444656" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="201.070232496511,101.6">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-77.4702324965115,112.388094167281"
+              Start="0,0"
+              End="-77.4702324965115,104.888094167281">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,34.8030450344996" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,34.8030450344996"
+                    Point2="0,38.8030450344996"
+                    Point3="-4,38.8030450344996" />
+                  <mssgle:LineSegment
+                    End="-73.4702324965115,38.8030450344996" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-73.4702324965115,38.8030450344996"
+                    Point2="-77.4702324965115,38.8030450344996"
+                    Point3="-77.4702324965115,42.8030450344996" />
+                  <mssgle:LineSegment
+                    End="-77.4702324965115,104.888094167281" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 1]"
+          TopLeft="235.670232496511,101.6">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="93.180417774024,108.512168268308"
+              Start="0,0"
+              End="93.180417774024,101.012168268308">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,50.256084134154" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,50.256084134154"
+                    Point2="0,54.256084134154"
+                    Point3="4,54.256084134154" />
+                  <mssgle:LineSegment
+                    End="89.180417774024,54.256084134154" />
+                  <mssgle:CubicBezierSegment
+                    Point1="89.180417774024,54.256084134154"
+                    Point2="93.180417774024,54.256084134154"
+                    Point3="93.180417774024,58.256084134154" />
+                  <mssgle:LineSegment
+                    End="93.180417774024,101.012168268308" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 2]"
+          TopLeft="270.270232496511,101.6">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="255.471941407879,91.1238086008642"
+              Start="0,0"
+              End="255.471941407879,83.6238086008642">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,27.4613507333932" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,27.4613507333932"
+                    Point2="0,31.4613507333932"
+                    Point3="4,31.4613507333932" />
+                  <mssgle:LineSegment
+                    End="251.471941407879,31.4613507333932" />
+                  <mssgle:CubicBezierSegment
+                    Point1="251.471941407879,31.4613507333932"
+                    Point2="255.471941407879,31.4613507333932"
+                    Point3="255.471941407879,35.4613507333932" />
+                  <mssgle:LineSegment
+                    End="255.471941407879,83.6238086008642" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 3]"
+          TopLeft="123.6,255.588094167281">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="150.992848215467,102.947618042452"
+              Start="0,0"
+              End="150.992848215467,95.4476180424522">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,63.7142086589392" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,63.7142086589392"
+                    Point2="0,67.7142086589392"
+                    Point3="4,67.7142086589392" />
+                  <mssgle:LineSegment
+                    End="146.992848215467,67.7142086589392" />
+                  <mssgle:CubicBezierSegment
+                    Point1="146.992848215467,67.7142086589392"
+                    Point2="150.992848215467,67.7142086589392"
+                    Point3="150.992848215467,71.7142086589392" />
+                  <mssgle:LineSegment
+                    End="150.992848215467,95.4476180424522" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 4]"
+          TopLeft="325.321749243001,251.712168268308">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,106.823543941426"
+              Start="0,0"
+              End="0,99.323543941426">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,99.323543941426" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 5]"
+          TopLeft="525.74217390439,243.923808600864">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-156.749325688924,114.611903608869"
+              Start="0,0"
+              End="-156.749325688924,107.111903608869">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,71.386439272144" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,71.386439272144"
+                    Point2="0,75.386439272144"
+                    Point3="-4,75.386439272144" />
+                  <mssgle:LineSegment
+                    End="-152.749325688924,75.386439272144" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-152.749325688924,75.386439272144"
+                    Point2="-156.749325688924,75.386439272144"
+                    Point3="-156.749325688924,79.386439272144" />
+                  <mssgle:LineSegment
+                    End="-156.749325688924,107.111903608869" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 6]"
+          TopLeft="420.192848215467,376.855156827195">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="141.48371167572,0"
+              Start="0,0"
+              End="133.98371167572,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="133.98371167572,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 7]"
+          TopLeft="652.476559891187,353.574601444656">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="71.6068722526585,-117.830685494436"
+              Start="0,0"
+              End="71.6068722526585,-110.330685494436">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-54.9153427472182" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-54.9153427472182"
+                    Point2="0,-58.9153427472182"
+                    Point3="4,-58.9153427472182" />
+                  <mssgle:LineSegment
+                    End="67.6068722526585,-58.9153427472182" />
+                  <mssgle:CubicBezierSegment
+                    Point1="67.6068722526585,-58.9153427472182"
+                    Point2="71.6068722526585,-58.9153427472182"
+                    Point3="71.6068722526585,-62.9153427472182" />
+                  <mssgle:LineSegment
+                    End="71.6068722526585,-110.330685494436" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
