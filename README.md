@@ -2,7 +2,7 @@
 This project demonstrates an SSIS file-handling ETL pipeline that processes multiple input files from a source directory and packages them into a ZIP archive using SSIS.  The solution is designed to automate file movement and compression, making it suitable for batch file delivery, archival, or downstream data transfer workflows.
 
 
-🎯 Project Objective
+## 🎯 Project Objective
 
 Design and implement an SSIS package that:
 
@@ -18,7 +18,9 @@ Organizes files into structured output folders
 
 Supports repeatable and automated execution
 
-🛠 Tools & Technologies
+
+
+## 🛠 Tools & Technologies
 
 SSIS (SQL Server Integration Services)
 
@@ -28,7 +30,9 @@ Flat Files (CSV, TXT)
 
 Windows File System
 
-📂 Source Files
+
+
+## 📂 Source Files
 
 The following files are used as input and processed by the SSIS package:
 
@@ -40,6 +44,7 @@ Data_2.csv
 
 Data_3.csv
 
+
 <img width="773" height="121" alt="image" src="https://github.com/user-attachments/assets/bda91d46-cac4-4db3-b858-71afef3f83ed" />
 
 
@@ -49,7 +54,8 @@ Main Folder/
 
 All files located in this directory are considered input for the SSIS package.
 
-🧩 Package Architecture
+
+## 🧩 Package Architecture
 
 The SSIS project contains the following components:
 
@@ -73,12 +79,14 @@ ZIP file generation logic
 <img width="356" height="430" alt="image" src="https://github.com/user-attachments/assets/1f5b7f53-a851-4a38-a73f-471efa8c0983" />
 
 
-🔁 Control Flow Design
+## 🔁 Control Flow Design
+
 
 <img width="961" height="517" alt="image" src="https://github.com/user-attachments/assets/2f1c464e-609a-4455-a6a0-053b611033db" />
 
 
-Control Flow Logic
+## Control Flow Logic
+
 
 1️⃣ File System Task – Copy Files
 
@@ -86,9 +94,11 @@ Copies files from Main Folder
 
 Moves them to a working or staging directory
 
+
 2️⃣ File Processing / Organization Task
 
 Ensures files are grouped correctly before compression
+
 
 3️⃣ ZIP Creation Task
 
@@ -96,7 +106,8 @@ Compresses copied files into a single ZIP archive
 
 Output stored in designated destination folder
 
-🔄 Data Flow Design
+
+## 🔄 Data Flow Design
 
 This project is file-based, not row-based.
 No traditional SSIS Data Flow transformations are used.
@@ -114,7 +125,7 @@ Generated automatically during package execution
 <img width="1071" height="251" alt="image" src="https://github.com/user-attachments/assets/0f97047b-c243-4ea5-9016-7416322ebaec" />
 
 
-Output Folders
+## Output Folders
 unzip folder/
 
 
@@ -136,7 +147,7 @@ Package completes successfully
 <img width="1912" height="1013" alt="image" src="https://github.com/user-attachments/assets/bca903d3-9a6f-498b-bd84-f525871073f5" />
 
 
-✅ Validation & Results
+## ✅ Validation & Results
 
 ZIP file contains all expected input files
 
